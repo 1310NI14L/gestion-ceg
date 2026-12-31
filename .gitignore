@@ -22,3 +22,14 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Configuration locale (mot de passe MySQL)
+config.properties
+
+# Fichiers générés par NetBeans
+build/
+dist/
+nbproject/private/
+
+# Bibliothèques du projet à envoyer malgré la règle *.jar
+!lib/*.jar
